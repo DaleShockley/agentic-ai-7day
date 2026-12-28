@@ -1,6 +1,6 @@
 # Engineering-Depth Glossary
 
-My working vocabulary for agentic AI, written **in my own words**. Target: 50+ terms by Oct 15 (Charter goal G3).
+My working vocabulary for agentic AI, written **in my own words**. Target: 50+ terms (Charter goal G3).
 
 For each term:
 - **What it is:** a plain definition

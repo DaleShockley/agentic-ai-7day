@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Owner** | Dale Shockley |
-| **Dates** | Sep 28 – Oct 15, 2026 |
+| **Started** | Sep 28, 2026 |
 | **Status** | 🟢 Approved: executing Week 0 |
 | **Deliverable** | TPM Reporting & Portfolio Builder (capstone) |
 
@@ -19,7 +19,7 @@ I've led agentic AI programs at enterprise scale, including co-designing the arc
 |---|---|---|
 | G1 | Hands-on build competence | All 7 builds working; can explain every file in the Day 4 task without notes |
 | G2 | TPM Reporting & Portfolio Builder shipped | Generates a status report, risk register and charter from project inputs; runs weekly without me |
-| G3 | **Engineering-depth vocabulary** | 50+ terms in [my glossary](glossary.md) in my own words; pass the "Go deeper" drill on 3 standard AI TPM interview questions by Oct 15 |
+| G3 | **Engineering-depth vocabulary** | 50+ terms in [my glossary](glossary.md) in my own words; pass the "Go deeper" drill on 3 standard AI TPM interview questions |
 | G4 | Interview-ready evidence | Public repo with 7 TPM write-ups, a capstone case study and 3 STAR stories |
 | G5 | Coding confidence | At least one change made by me, without Claude, on each of Days 4, 5 and 6 |
 
@@ -45,25 +45,25 @@ I've led agentic AI programs at enterprise scale, including co-designing the arc
 
 ## 4. Plan and constraints
 
-| Date | Session |
+No fixed end date. Sessions run in this order:
+
+| # | Session |
 |---|---|
-| Mon 9/28 | Charter + Anthropic Academy "Claude Code in Action" |
-| Tue 9/29 | Day 1: status report drafter |
-| Wed 9/30 | Day 2: MCP, outside context for risk reviews |
-| Thu 10/1 | Day 3: risk assessment skill |
-| Fri 10/2 | *Buffer* |
-| Mon 10/5 | Day 4: deploy the status report (part 1) |
-| Tue 10/6 | Day 4 part 2 / *buffer* |
-| Wed 10/7 | Day 5: portfolio site |
-| Thu 10/8 | Day 6: scheduled reporting |
-| Fri 10/9 | Day 7: TPM assistant |
-| Mon 10/12 | Capstone build |
-| Tue 10/13 | Capstone case study + 3 STAR stories |
-| Wed 10/14 | Mock interview: "Go deeper" drill |
-| Thu 10/15 | **Done.** Buffer / polish |
+| 1 | Charter + Anthropic Academy "Claude Code in Action" |
+| 2 | Day 1: status report drafter |
+| 3 | Day 2: MCP, outside context for risk reviews |
+| 4 | Day 3: risk assessment skill |
+| 5 | Day 4: deploy the status report (part 1) |
+| 6 | Day 4 part 2 |
+| 7 | Day 5: portfolio site |
+| 8 | Day 6: scheduled reporting |
+| 9 | Day 7: TPM assistant |
+| 10 | Capstone build |
+| 11 | Capstone case study + 3 STAR stories |
+| 12 | Mock interview: "Go deeper" drill |
 
 **Constraints**
-- **Time:** about 2–2.5 hours per session, more when available. If I'm ahead, pull the next session forward.
+- **Time:** about 2–2.5 hours per session, more when available.
 - **Budget:** no more than $20 beyond the Claude subscription, with spending caps on every paid service.
 - **Confidentiality:** public repo, so generic employer names and fictional sample data only.
 - **Governance:** anything that sends, publishes, deploys or spends money needs explicit approval first.
@@ -74,7 +74,7 @@ I've led agentic AI programs at enterprise scale, including co-designing the arc
 
 | # | Risk | L | I | Mitigation |
 |---|---|---|---|---|
-| R1 | Day 4 (TypeScript + deploy) runs over | H | M | Buffer on Tue 10/6; 20 minutes of TypeScript pre-reading on Day 3 |
+| R1 | Day 4 (TypeScript + deploy) runs over | H | M | Day 4 split into two sessions; 20 minutes of TypeScript pre-reading on Day 3 |
 | R2 | Job search or interviews take priority | M | H | Weekends as overflow; the cut line protects the must-haves |
 | R3 | Claude usage limits on heavy build days | M | M | Plan Mode to reduce rework; split heavy days into two sessions |
 | R4 | Copy-pasting without learning, so depth doesn't stick | M | H | Predict before each prompt, daily glossary, "Go deeper" drill, quiz |
@@ -89,3 +89,4 @@ I've led agentic AI programs at enterprise scale, including co-designing the arc
 | Date | Change |
 |---|---|
 | 2026-09-28 | Charter created and approved |
+| 2026-11-10 | Removed the Oct 15 target date; schedule is now an ordered session list |

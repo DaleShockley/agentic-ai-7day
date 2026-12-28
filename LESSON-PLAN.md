@@ -6,7 +6,7 @@ A structured path through the free [Agentic AI: 7-Day Build Challenge](https://b
 2. **Career growth toward AI TPM** — a TPM write-up for every build, so the repo reads like real program work.
 3. **Stronger coding skills** — a small, deliberate coding lesson each day instead of blind copy-paste.
 
-**Theme:** every build day adds a piece of one capstone, a **TPM Reporting & Portfolio Builder**, using a *fictional* sample project. Goals, schedule (target **Oct 15, 2026**), scope and risks are in the [program charter](docs/00-program-charter.md).
+**Theme:** every build day adds a piece of one capstone, a **TPM Reporting & Portfolio Builder**, using a *fictional* sample project. Goals, schedule, scope and risks are in the [program charter](docs/00-program-charter.md).
 
 > **How to use this file:** Work top to bottom. Tick boxes as you go. Log each session in [PROGRESS.md](PROGRESS.md). To pick up in a new chat, see [Resuming in a new chat](#resuming-in-a-new-chat).
 

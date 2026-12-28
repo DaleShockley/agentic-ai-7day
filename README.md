@@ -4,7 +4,7 @@ An AI assistant, built with Claude Code, that turns raw project updates into exe
 
 Built during the [Agentic AI: 7-Day Build Challenge](https://buildwithagents.vercel.app/). All project data is fictional ("Project Atlas").
 
-📋 [Program charter](docs/00-program-charter.md) · 📝 [Day 1 write-up](docs/day1-tpm-writeup.md) · 📖 [Glossary](docs/glossary.md) · 🎯 Target: Oct 15, 2026
+📋 [Program charter](docs/00-program-charter.md) · 📝 [Day 1 write-up](docs/day1-tpm-writeup.md) · 📖 [Glossary](docs/glossary.md)
 
 ## Shipped so far: Day 1, Status Report Drafter
 
