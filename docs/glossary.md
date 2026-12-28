@@ -60,7 +60,7 @@ Text marked *[added]* came from a review session. Rewrite it in my own words onc
 
 #### Plan Mode
 - **What it is:** A Claude Code mode where Claude researches and proposes a step-by-step plan without editing files until I approve it.
-- **How it works underneath:** The app restricts Claude to read-only tools; the only file it can write is the plan itself. Edits are unlocked only when I approve the plan. That's enforced by the app, not just promised by the model (compare Hook vs. CLAUDE.md). On Day 1, the plan for the 10/02 run listed the expected colors before running, so it doubled as the answer key *[added]*.
+- **How it works underneath:** The app restricts Claude to read-only tools; the only file it can write is the plan itself. Edits are unlocked only when I approve the plan. That's enforced by the app, not just promised by the model (compare Hook vs. CLAUDE.md). On Day 1, I scored the answer key for the 10/02 run by hand, then checked the agent's colors against it *[added]*.
 - **Interview sentence:** Plan Mode is "align before you build": for any multi-step or risky change, the agent proposes scope and sequencing and I approve before a file is touched. It's cheaper to correct a plan than to unwind changes, and it keeps the decision with me.
 
 <!-- Still to add: MCP, MCP server, skill, subagent, rewind, permissions, routine, prompt vs. system prompt -->
